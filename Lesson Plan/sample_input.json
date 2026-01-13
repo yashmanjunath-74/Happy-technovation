@@ -1,0 +1,77 @@
+{
+  "course_metadata": {
+    "start_date": "2026-02-01",
+    "end_date": "2026-03-15",
+    "daily_limit": 2.0,
+    "weekly_hours": 10.0
+  },
+  "constraints": {
+    "holidays": [
+      "2026-02-14",
+      "2026-02-20"
+    ],
+    "work_days": [0, 1, 2, 3, 4]
+  },
+  "syllabus": [
+    {
+      "name": "Module 1: Introduction to Data Structures",
+      "chapters": [
+        {
+          "name": "Chapter 1: Basics",
+          "topics": [
+            {
+              "name": "Introduction to Algorithms",
+              "estimated_hours": 1.5,
+              "content": "Definition, characteristics, and examples of algorithms."
+            },
+            {
+              "name": "Big O Notation",
+              "estimated_hours": 2.0,
+              "content": "Understanding time and space complexity."
+            }
+          ]
+        },
+        {
+          "name": "Chapter 2: Arrays and Linked Lists",
+          "topics": [
+            {
+              "name": "Arrays and Dynamic Arrays",
+              "estimated_hours": 3.0,
+              "content": "Memory layout, insertion, deletion complexities."
+            },
+            {
+              "name": "Singly Linked Lists",
+              "estimated_hours": 2.5,
+              "content": "Node structure, traversal, insertion."
+            },
+            {
+              "name": "Doubly Linked Lists",
+              "estimated_hours": 1.0,
+              "content": "Differences from singly linked lists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Module 2: Advanced Structures",
+      "chapters": [
+        {
+          "name": "Chapter 3: Trees",
+          "topics": [
+            {
+              "name": "Binary Search Trees",
+              "estimated_hours": 4.0,
+              "content": "BST properties, search, insert, delete operations."
+            },
+            {
+              "name": "AVL Trees",
+              "estimated_hours": 2.0,
+              "content": "Balancing logic and rotations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

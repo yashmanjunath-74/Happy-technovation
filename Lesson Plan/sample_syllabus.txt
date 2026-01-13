@@ -1,0 +1,30 @@
+Subject: Artificial Intelligence and Machine Learning
+Module 1: Introduction to AI
+- Definition, history, and applications of AI
+- AI vs Machine Learning vs Deep Learning
+- The Turing Test and Chinese Room Argument
+- Intelligent Agents: Rationality, PEAS (Performance measure, Environment, Actuators, Sensors)
+- Types of Agents: Simple Reflex, Model-Based, Goal-Based, Utility-Based
+
+Module 2: Problem Solving by Search
+- Uninformed Search Strategies: BFS, DFS, Uniform Cost Search
+- Heuristic Search Strategies: A* Search, Greedy Best-First Search
+- Adversarial Search: Minimax Algorithm, Alpha-Beta Pruning
+- Constraint Satisfaction Problems (CSP)
+
+Module 3: Knowledge Representation
+- Propositional Logic: Syntax and Semantics
+- First-Order Logic (FOL): Quantifiers, Inference
+- Knowledge Engineering in FOL
+- Forward and Backward Chaining
+
+Module 4: Machine Learning Basics
+- Supervised Learning: Linear Regression, Logistic Regression, Decision Trees
+- Unsupervised Learning: K-Means Clustering, PCA
+- Neural Networks: Perceptrons, Multi-Layer Perceptrons (MLP)
+- Backpropagation Algorithm
+
+Module 5: Advanced Topics
+- Natural Language Processing (NLP): Basics of parsing, sentiment analysis
+- Reinforcement Learning: Q-Learning basics
+- Ethics in AI: Bias, Fairness, and Explainability
